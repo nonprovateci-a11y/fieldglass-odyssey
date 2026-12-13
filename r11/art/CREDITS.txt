@@ -1,0 +1,207 @@
+Fieldglass   •   Material and terrain credits
+
+Elevation
+
+The alpine relief is derived from the U.S. Geological Survey 3D Elevation
+Program, 1/3 arc-second tile n44w111 (public domain). The elevation samples
+were cropped, rescaled and combined with the fictional valley. The game is
+not a geographic reconstruction.
+https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/13/TIFF/current/n44w111/USGS_13_n44w111.tif
+
+The Copper Dunes escarpments and canyon profiles use U.S. Geological
+Survey 3D Elevation Program data, 1/3 arc-second tile n38w110 (public
+domain). The game bends and rescales the ridges, adds a new river level
+and generates windblown sand and rock formations around them.
+https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/13/TIFF/current/n38w110/USGS_13_n38w110.tif
+
+Glacier Fields uses the glacier valleys and summit relief from U.S.
+Geological Survey 3D Elevation Program data, 1/3 arc-second tile n47w122
+(public domain). The source was projected to UTM, cropped and rescaled.
+https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/13/TIFF/current/n47w122/USGS_13_n47w122.tif
+
+Palm Archipelago uses valley profiles from the Nā Pali Coast on Kauaʻi.
+U.S. Geological Survey 3D Elevation Program, 1/3 arc-second tile n23w160
+(public domain). Projected, rescaled and combined with fictional beaches,
+sea stacks and underwater terrain.
+https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/13/TIFF/current/n23w160/USGS_13_n23w160.tif
+
+Obsidian Caldera incorporates crater elevations from Kīlauea and
+secondary cones from Mauna Kea. U.S. Geological Survey 3D Elevation
+Program, 1/3 arc-second tile n20w156 (public domain). Projected and
+combined with new slopes, channels and an animated lava lake.
+https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/13/TIFF/current/n20w156/USGS_13_n20w156.tif
+
+Textures and models
+
+The following sources are available from Poly Haven under CC0 1.0.
+https://polyhaven.com/license
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Terrain and timber
+These scans supply surface colour, roughness, relief and occlusion for
+trails, forest soil, cliffs, the riverbed, rocks and tree trunks.
+
+Rocky Trail by Amal Kumar
+https://polyhaven.com/a/rocky_trail
+Grass Path 3 by Rob Tuytel
+https://polyhaven.com/a/grass_path_3
+Leaves Forest Ground by Dario Barresi and Dimitrios Savva
+https://polyhaven.com/a/leaves_forest_ground
+Aerial Grass Rock by Rob Tuytel
+https://polyhaven.com/a/aerial_grass_rock
+Aerial Rocks 01 by Rob Tuytel
+https://polyhaven.com/a/aerial_rocks_01
+Aerial Rocks 02 by Rob Tuytel
+https://polyhaven.com/a/aerial_rocks_02
+Dry River Pebbles by Amal Kumar
+https://polyhaven.com/a/dry_river_pebbles
+Marble Cliff 02 by Amal Kumar
+https://polyhaven.com/a/marble_cliff_02
+Mossy Rock by Rob Tuytel
+https://polyhaven.com/a/mossy_rock
+Rock Moss Set 01 by Kless Gyzen
+https://polyhaven.com/a/rock_moss_set_01
+Pine Bark by Dimitrios Savva
+https://polyhaven.com/a/pine_bark
+
+Trees and plants
+The source meshes were sampled to build trunk geometry, branch clusters,
+directional crown lighting and the atlas of grasses, ferns and wildflowers.
+
+Fir Tree 01 by Rob Tuytel and Rico Cilliers
+https://polyhaven.com/a/fir_tree_01
+Fir Sapling Medium by Rob Tuytel and Rico Cilliers
+https://polyhaven.com/a/fir_sapling_medium
+Tree Small 02 by Rico Cilliers
+https://polyhaven.com/a/tree_small_02
+Grass Medium 01 by Rob Tuytel and Rico Cilliers
+https://polyhaven.com/a/grass_medium_01
+Grass Medium 02 by Rico Cilliers
+https://polyhaven.com/a/grass_medium_02
+Grass Bermuda 01 by Rico Cilliers
+https://polyhaven.com/a/grass_bermuda_01
+Fern 02 by Rob Tuytel and Rico Cilliers
+https://polyhaven.com/a/fern_02
+Flower Ursinia by Jenelle van Heerden and Rico Cilliers
+https://polyhaven.com/a/flower_ursinia
+Flower Heliophila by Jenelle van Heerden
+https://polyhaven.com/a/flower_heliophila
+Flower Stinkkruid by Jenelle van Heerden and Rico Cilliers
+https://polyhaven.com/a/flower_stinkkruid
+Dandelion 01 by Rob Tuytel and Rico Cilliers
+https://polyhaven.com/a/dandelion_01
+Shrub Sorrel 01 by Rico Cilliers
+https://polyhaven.com/a/shrub_sorrel_01
+Shrub 03 by Rico Cilliers
+https://polyhaven.com/a/shrub_03
+Nettle Plant by Rob Tuytel and Rico Cilliers
+https://polyhaven.com/a/nettle_plant
+Weed Plant 02 by Rob Tuytel and Rico Cilliers
+https://polyhaven.com/a/weed_plant_02
+
+Equipment
+The material atlas combines normal, colour and roughness information.
+
+Brown Leather by Rob Tuytel
+https://polyhaven.com/a/brown_leather
+Rough Wood by Rob Tuytel
+https://polyhaven.com/a/rough_wood
+Metal Plate 02 by Rob Tuytel
+https://polyhaven.com/a/metal_plate_02
+Rough Linen by colormass and Rico Cilliers
+https://polyhaven.com/a/rough_linen
+
+Sky
+The upper hemispheres of the HDR panoramas were tone mapped for WebGL.
+
+Sunflowers (Pure Sky) by Jarod Guest and Sergej Majboroda
+https://polyhaven.com/a/sunflowers_puresky
+Evening Road 01 (Pure Sky) by Jarod Guest and Sergej Majboroda
+https://polyhaven.com/a/evening_road_01_puresky
+Overcast Soil (Pure Sky) by Jarod Guest and Sergej Majboroda
+https://polyhaven.com/a/overcast_soil_puresky
+
+City panoramas, pavement, facades, marble, reefs, sand and snow
+Poly Haven • CC0 1.0
+Modern Buildings 2 by Alexander Scholten
+https://polyhaven.com/a/modern_buildings_2
+Modern Buildings Night by Greg Zaal
+https://polyhaven.com/a/modern_buildings_night
+Clean Asphalt by Dimitrios Savva
+https://polyhaven.com/a/clean_asphalt
+Concrete Pavement 02 by Charlotte Baglioni
+https://polyhaven.com/a/concrete_pavement_02
+Concrete Tile Facade by Charlotte Baglioni
+https://polyhaven.com/a/concrete_tile_facade
+Marble 01 by Rob Tuytel
+https://polyhaven.com/a/marble_01
+Coral Ground 02 by Rob Tuytel
+https://polyhaven.com/a/coral_ground_02
+Coral Gravel by Rob Tuytel
+https://polyhaven.com/a/coral_gravel
+Sand 01 by Rob Tuytel
+https://polyhaven.com/a/sand_01
+Snow 01 by Rob Tuytel
+https://polyhaven.com/a/snow_01
+
+Orbital textures
+
+Solar System Scope, https://www.solarsystemscope.com/textures/
+Creative Commons Attribution 4.0 International
+https://creativecommons.org/licenses/by/4.0/
+
+Earth day, Earth night, Earth clouds, Sun, Moon, Mercury, Venus atmosphere,
+Mars, Jupiter, Saturn, Saturn ring alpha, Uranus, Neptune and Stars Milky Way.
+Fieldglass uses resized, color-adjusted WebP atlases with lighting, combined
+cloud and night channels, a water mask and a real-time orbital shader.
+Regional vegetation and ice use a downsampled index derived from the
+colour of the day texture. Local ecology and tree placement are fictional.
+The orbital shader uses an additional relief atlas derived from the USGS
+elevation and Solar System Scope cloud data credited above. Extra detail is
+procedural. Planetary radii and mean orbital distances use real-world values.
+Orbital phases are fixed. Travel speeds and landing terrains are fictional.
+
+Martian relief
+Coprates Chasma and Acidalia Planitia use selected regions of Mars
+Reconnaissance Orbiter HiRISE digital terrain models. NASA, JPL-Caltech
+and University of Arizona. Products by Alfred McEwen with Kris Amanda
+Akers and Branden M Gosse, respectively.
+https://hirise-pds.lpl.arizona.edu/PDS/DTM/ESP/ORB_060300_060399/ESP_060333_1660_ESP_060188_1660/DTEEC_060333_1660_060188_1660_A01.IMG
+https://hirise-pds.lpl.arizona.edu/PDS/DTM/ESP/ORB_063900_063999/ESP_063905_2065_ESP_063259_2065/DTEEC_063905_2065_063259_2065_A01.IMG
+The game samples and compresses the elevations, shifts their vertical
+origin and blends their edges with fictional terrain. Landing positions,
+lighting, rocks, erosion and surrounding terrain are artistic choices.
+
+Lunar relief
+Selected elevations from the Tycho central peak stereo terrain model
+of the Lunar Reconnaissance Orbiter Camera, NASA, GSFC and Arizona State
+University. LROC principal investigator Mark Robinson.
+https://pds.lroc.asu.edu/data/LRO-L-LROC-5-RDR-V1.0/LROLRC_2001/DATA/SDP/NAC_DTM/TYCHOPK07/NAC_DTM_TYCHOPK07_E433S3487.IMG
+Resampled to six metres. Nearby elevations fill gaps in the survey.
+The game shifts the height origin, orientation and location, then blends
+the edges into original terrain. Details, lighting and rocks are artistic.
+
+
+Global relief on Earth
+NOAA National Centers for Environmental Information (2022). ETOPO 2022
+15 Arc-Second Global Relief Model. NOAA NCEI. 60 arc-second global
+surface elevation product accessed 12 December 2026.
+https://www.ngdc.noaa.gov/mgg/global/relief/ETOPO2022/data/60s/60s_surface_elev_gtif/ETOPO_2022_v1_60s_N90W180_surface.tif
+Mean elevations on a reduced grid anchor the fictional landscape and
+seabed outside the Fieldglass region. Real geographic features are
+generalized. The game is unsuitable for real-world navigation.
+
+
+Cracked road surface
+Asphalt 02 by Rob Tuytel
+Poly Haven • CC0 1.0
+https://polyhaven.com/a/asphalt_02
+
+Waterfront masonry, marine timber and concrete
+Poly Haven • CC0 1.0
+Stone Wall 04 by Amal Kumar
+https://polyhaven.com/a/stone_wall_04
+Weathered Planks by Dimitrios Savva and Dario Barresi
+https://polyhaven.com/a/weathered_planks
+Concrete Wall 009 by Charlotte Baglioni
+https://polyhaven.com/a/concrete_wall_009

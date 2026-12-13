@@ -1,0 +1,12 @@
+.game-files{margin-top:22px;border-top:1px solid #d5c79552;display:flex;align-items:center;gap:8px clamp(15px,1.58vw,24px);flex-wrap:wrap;padding-top:10px}
+.game-files a,.game-files #shareGame{font:600 14px/1.36 "Trebuchet MS",Arial,sans-serif;display:inline-flex;align-items:center;gap:7px;min-height:40px;color:#f6e2b3;text-decoration:none;background:none;border:0;padding:0}
+.game-files svg{width:17px;height:17px;stroke:currentColor;fill:none;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}
+.game-files a:hover,.game-files #shareGame:hover{color:white;text-decoration:underline;text-underline-offset:4px}
+.game-files a:focus-visible{outline:2px solid #ffdc89;outline-offset:3px}
+#shareAddress{width:100%;margin-top:6px;border:1px solid #dacc974f;color:#fff4d8;background:#10241cee;border-radius:6px;padding:10px;font-size:16px}
+@media(max-width:500px){
+  .game-files{margin-top:14px;gap:3px 14px}
+  .game-files a,.game-files #shareGame{font-size:13px;gap:5px}
+  .game-files svg{height:15px;width:15px}
+}
+@media(max-width:400px){.game-files{padding-right:42px}}

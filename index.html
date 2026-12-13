@@ -1,0 +1,91 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#172922"><title>Fieldglass Odyssey</title>
+<meta name="description" content="Play Fieldglass Odyssey in your browser or download it for offline play. Explore cities, dive beneath the waves and fly through the solar system.">
+<meta property="og:title" content="Fieldglass Odyssey">
+<meta property="og:description" content="From Alder Valley to low Earth orbit. Create your own world and play in the browser.">
+<meta property="og:type" content="website"><link rel="icon" type="image/svg+xml" href="r11/crest.svg"><link rel="stylesheet" href="r11/game.css"><link rel="modulepreload" href="r11/pack/worlds.mjs"><link rel="stylesheet" href="share.css"><script defer src="share.js"></script></head><body>
+<section id="worlds" hidden>
+  <div id="panorama" aria-hidden="true"><video id="vista" muted loop playsinline preload="none" disablepictureinpicture></video></div>
+  <div class="worldcard">
+    <div class="game-title"><img src="r11/crest.svg" width="70" height="70" alt=""><h1>Fieldglass</h1></div>
+    <h2 id="worldHeading">Your worlds</h2>
+    <div id="worldList" aria-labelledby="worldHeading"></div><form id="worldForm"><input id="worldName" maxlength="48" placeholder="World name" aria-label="World name" required><button id="submitWorld">Create world</button><button type="button" id="cancelRename" hidden>Cancel</button></form>
+    <div class="archive-controls">
+      <input id="worldFile" type="file" accept=".json,application/json" hidden>
+      <button id="importWorld" type="button"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 14v6h16v-6M12 15V3m-5 5 5-5 5 5"/></svg>Import world</button>
+      <small>Open a saved copy from this device</small>
+    </div>
+    <p id="worldMessage" role="status"></p>
+    <div class="game-files">
+      <a href="Fieldglass-v11.zip" download title="Download the offline game (49.3 MB ZIP)"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 15v5h16v-5M12 3v12m-5-5 5 5 5-5"/></svg>Offline ZIP</a>
+      <a href="Fieldglass-v11-Guide.pdf" target="_blank" rel="noopener"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14"/></svg>Guide</a>
+      <button type="button" id="shareGame" aria-live="polite"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m9 15 6-6m-5-2 3-3a5 5 0 1 1 7 7l-3 3m-3 3-3 3a5 5 0 1 1-7-7l3-3"/></svg><span>Copy link</span></button>
+    </div>
+    <input id="shareAddress" readonly hidden aria-label="Game link">
+  </div>
+  <button id="vistaSwitch" type="button" hidden aria-label="Pause background">
+    <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 4h4v16H6zm8 0h4v16h-4z"/><path d="M7 4l13 8-13 8z"/></svg>
+  </button>
+</section><div id="startup" role="status"><strong>Fieldglass</strong><p id="loadStatus">Opening Fieldglass…</p><a href="./" hidden>Reload game</a><button id="startBack" type="button" hidden>Back to worlds</button></div>
+<main id="world"><canvas id="scene" tabindex="0" aria-label="Fieldglass open world"></canvas><div class="vignette"></div>
+<header><div class="mark"><svg width="40" height="40" viewBox="0 0 44 44" aria-hidden="true"><path d="m22 2 18 10v20L22 42 4 32V12z" fill="#243d33" stroke="#d7cd9c"/><path d="m9 29 11-19 5 8-6 10h-5l7-12-1-2-9 15zm14 0 6-11 7 11h-5l-2-4-2 4z" fill="#e6d3a2"/></svg><div><h1>Fieldglass</h1><div id="region">Alder Valley</div></div></div></header>
+<div id="bearing"><div id="compass"></div><span>◆</span></div>
+<button id="radar" title="Open world map (M)" aria-label="Open world map"><canvas id="mini"></canvas><b>N</b></button><div id="coords"></div>
+<div id="arrival" aria-hidden="true"><span></span><strong></strong></div>
+<div id="altitude" hidden></div><div id="routeHUD" hidden><span></span><i></i></div><div id="lens" hidden aria-hidden="true"><div class="lens-ruler"></div><span></span></div><div class="sight" aria-hidden="true"></div><div id="forceBar" hidden></div><div id="hint" role="status"></div><button id="context" hidden></button>
+<section class="vitals"><div class="readings"><div id="modeBadge"></div><span id="fps" hidden></span></div><div id="healthBox"><span>Health</span><meter id="hp" min="0" max="100" value="100"></meter><span id="hpText">100</span></div><div id="sync">Connecting</div></section>
+<div class="loadout"><div id="supply" hidden></div><div id="heldName"></div><div id="weaponbar" aria-label="Hotbar"></div></div><nav id="menu"></nav>
+<div class="touch"><button data-key="KeyW" aria-label="Move forward">▲</button><button data-key="KeyA" aria-label="Move left">◀</button><button data-key="KeyS" aria-label="Move backward">▼</button><button data-key="KeyD" aria-label="Move right">▶</button><button id="touchJump">Jump</button><button id="touchUse">Use</button></div>
+<div class="touch-tools"><button id="touchCamera">View</button><button id="touchInspect">Inspect</button><button id="touchFly" aria-pressed="false">Fly</button><button id="touchDown">Dive</button><button id="touchBoost">Boost</button><button id="touchAim" aria-pressed="false">Aim</button><button id="touchZoomOut" hidden>− Zoom</button><button id="touchZoomIn" hidden>+ Zoom</button><button id="touchMode" hidden>Mode</button><button id="touchDrop">Drop</button></div>
+</main><dialog id="panel" aria-labelledby="panelTitle"><div class="sheet"><div class="panelHead"><div><small>FIELDGLASS</small><h2 id="panelTitle"></h2></div><button id="close" aria-label="Close panel">✕</button></div>
+<div id="settingsPane" hidden><label class="setting">Field of view <output id="fovOut"></output><input id="fov" type="range" min="50" max="110" step="1"></label>
+<label class="setting">Mouse sensitivity <output id="sensOut"></output><input id="sens" type="range" min="0.5" max="2.5" step=".1"></label>
+<label class="line">View bobbing <input id="bob" type="checkbox"></label><label class="line">Raindrops on lens <input id="droplets" type="checkbox"></label><label class="line">Sound effects <input id="sound" type="checkbox"></label>
+<label class="line">Graphics <select id="quality" aria-describedby="graphicsInfo"><option value="auto">Auto</option><option value="cinematic">Cinematic</option><option value="performance">Performance</option></select></label>
+<p id="graphicsInfo" class="graphics-info"></p>
+<label class="line">Show frame rate <input id="showRate" type="checkbox" aria-describedby="rateDetails"></label>
+<p id="rateDetails" class="graphics-info" hidden></p>
+<label class="line" id="motionOption" hidden>Motion blur <input id="motionBlur" type="checkbox"></label>
+<label class="line">Nearby detail <select id="detail"><option value="3">Near</option><option value="4">Standard</option><option value="6">Far</option></select></label>
+<label class="line">Horizon distance <select id="horizon"><option value="512">512 m</option><option value="1024">1 km</option><option value="2048">2 km</option><option value="4096">4 km</option><option value="8192">8 km</option></select></label><label class="line">Game mode <select id="mode"><option value="creative">Creative</option><option value="survival">Survival</option></select></label><p id="modeInfo"></p>
+<label class="line">Camera <select id="camera"><option value="first">First person</option><option value="third">Third person</option></select></label>
+<div class="line"><span>Switch first / third person</span><button id="bindCamera" aria-label="Change the camera key">V</button></div>
+<div class="save-setting"><button id="exportActive">Export world</button>
+ <small id="archiveMessage" role="status">Download a copy to play on another device or offline.</small></div>
+<h3>Controls</h3><button id="manageKeys">View and change key bindings</button><a id="credits" href="r11/art/CREDITS.txt" target="_blank" rel="noopener">Art and data credits ↗</a></div>
+<div id="controlsPane" hidden><details id="fieldGuide"><summary>Exploration guide</summary><dl></dl></details>
+<p>Choose a binding, then press its replacement. Escape cancels. If a key is in use, the two bindings swap.</p><div id="keyRows"></div><button id="resetKeys">Restore default bindings</button></div>
+<div id="bagPane" hidden><div class="packlayout"><div><h3>Backpack</h3><div id="slots" class="slotgrid" aria-label="Inventory slots"></div>
+<h3>Hotbar</h3><div id="bagBar" class="slotgrid quickgrid"></div><div id="dropZone">Drop into world</div></div><aside id="catalog"></aside></div><div id="itemFocus">
+  <div id="focusThumb" aria-hidden="true"></div>
+  <div><h3 id="focusName"></h3><p id="itemInfo" aria-live="polite"></p></div>
+  <div class="focus-actions"><button id="bagUse" hidden>Equip</button><button id="customizeItem" hidden>Customize</button><button id="bagInspect" hidden>Inspect</button></div>
+</div><section id="customPanel" hidden aria-label="Equipment customization"></section><p id="bagHelp"></p></div>
+<div id="liftPane" hidden><p id="liftInfo"></p><div id="liftLevels" aria-label="Choose a floor"></div></div>
+<div id="mapPane" hidden>
+  <div id="chartTabs" role="group" aria-label="Choose a map">
+    <button id="surfaceTab" aria-pressed="true" aria-controls="worldChart">World map</button>
+    <button id="solarTab" aria-pressed="false" aria-controls="solarChart"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="12" cy="12" r="7"/><ellipse cx="12" cy="12" rx="12.2" ry="3.1" transform="rotate(-32 12 12)"/></svg>Solar system</button>
+    <button id="homeTab" hidden>Return to Alder Valley</button>
+  </div>
+  <div id="worldChart"><div class="atlas-layout"><div><div class="atlas"><canvas id="atlas" aria-label="Topographic world map"></canvas><b>N</b></div><div class="mapFoot"><span id="mapScale"></span><button id="minus" aria-label="Zoom out">−</button><button id="plus" aria-label="Zoom in">+</button><button id="overview">Overview</button><button id="center">Center on me</button></div></div>
+<aside id="places"><h3 id="placesTitle">Fast travel</h3><div id="destinations"></div></aside></div>
+<p class="mapHelp" id="mapHelp">Drag to pan. Scroll to zoom. The arrow marks your position.</p></div>
+  <div id="solarChart" hidden>
+    <section class="viewfinder" aria-labelledby="courseTitle">
+      <figure><img id="coursePhoto" alt=""><figcaption><span id="courseTag"></span><strong id="courseTitle"></strong></figcaption></figure>
+      <div class="course-info">
+        <p id="courseHint"></p>
+        <div class="metrics"><div><span>Distance</span><strong id="courseDistance"></strong></div><div><span id="metricType">Radius</span><strong id="courseRadius"></strong></div><div><span>Gravity</span><strong id="courseGravity"></strong></div></div>
+        <div class="routeActions">
+          <button id="courseJump">Jump here</button>
+          <button id="courseSet">Set course</button>
+          <button id="courseLand" hidden>Land</button>
+          <button id="courseStop" hidden>Cancel course</button>
+        </div>
+      </div>
+    </section>
+    <aside id="flightPlan"><h3>Destinations</h3><div id="routes"></div></aside>
+    <p class="mapHelp" id="flightHelp"></p>
+  </div>
+</div>
+</div></dialog><script src="r11/start.js"></script></body></html>
