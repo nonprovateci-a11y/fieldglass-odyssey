@@ -2,11 +2,13 @@
 
 Explore a mountain valley, enter the towers of Port Meridian, swim through a sunken ship and fly to other planets.
 
-[Download the offline game](Fieldglass-v11.zip) · [Player guide](Fieldglass-v11-Guide.pdf) · [Art and data credits](r11/art/CREDITS.txt)
+**[Play Fieldglass in your browser](https://nonprovateci-a11y.github.io/fieldglass-odyssey/)** · [Download the offline game (49.3 MB)](https://nonprovateci-a11y.github.io/fieldglass-odyssey/Fieldglass-v11.zip) · [Player guide (PDF)](https://nonprovateci-a11y.github.io/fieldglass-odyssey/Fieldglass-v11-Guide.pdf) · [Art and data credits](r11/art/CREDITS.txt)
 
 ## Play
 
-Open the published game in a current desktop browser. Enter a world name, choose **Create world**, then **Enter**. Click the scene to look around. Press **Esc** to release the pointer.
+Open the game in a current desktop browser. Choose **Enter** beside **Alder Valley** or create a new world. Click the scene to look around. Press **Esc** to release the pointer.
+
+Use **Copy link** on the world menu to share the game with friends. Each person plays independently and can save their own progress without a GitHub account.
 
 - **WASD** moves. **Space** jumps. **C** slides or descends.
 - **M** opens the map. Choose **Port Meridian** in Creative to visit the city.
